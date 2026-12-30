@@ -1,0 +1,1 @@
+{"name": "여행 가방", "short_name": "여행 가방", "start_url": "./", "display": "standalone", "background_color": "#e8f3f4", "theme_color": "#08757f", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
